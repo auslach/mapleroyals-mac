@@ -73,3 +73,15 @@ Version 0.7.1 replaces automatic startup with independent Change screen resoluti
 ## September 18: live resolution controls 0.7.2
 
 Resolution size/rate and Change screen resolution remain available during gameplay. Display operations preserve the running game session; Play remains disabled until that session closes. See [current behavior and validation](INTEGRATED_APP.md) and the adjacent checksum.
+
+## November 3, 2026: launcher 0.3.0 release package
+
+- ZIP: `download/MapleRoyals-Mac.zip`, 206,369 bytes.
+- SHA-256: `e6aeee66fcccc7f40b2fdb4eda83b0aaa4ea22228148157cf617afae97450331`; also in the adjacent checksum file.
+- Executable source: commit `423ef9ac0e2124cd750ac3640b5ef6490abd5506`. Release changes update the package and documentation.
+- Build: `python3 portable/build.py --zig build/toolchains/zig-aarch64-macos-0.16.0/zig --output dist/v0.3.0/MapleRoyals-Mac`.
+- Compiler: official Zig 0.16.0 for Apple Silicon; its archive matched the SHA-256 from the official download index.
+
+`python3 tests/run.py` passed all four suites: core checks, client processes, game updates, and compatibility-file setup. The build compiled the native arm64 launcher, Intel helper, and 32-bit Windows compatibility DLL. ZIP integrity, both extracted app signatures, version 0.3.0 in both bundles, executable architectures, the compatibility manifest checksum, bundled configuration and instructions, and installer action strings all passed checks. The archive contains no game assets or Wine runtime binaries. The tracked download is an exact copy of the built ZIP.
+
+This package includes downloaded game updates, client cards, the Play/Resolution/Settings layout, and the adapter compatibility fix. Earlier gameplay evidence is described in the developer guide and compatibility notes. Gameplay and the Windows ABI test were not repeated with this release ZIP. Clean-Mac setup, missing-Rosetta setup, first-open security prompts on another Mac, long sessions, and more than two simultaneous game clients remain unverified. The app uses an ad-hoc signature and is not notarized.

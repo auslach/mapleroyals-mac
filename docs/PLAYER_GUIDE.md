@@ -6,7 +6,7 @@ Download the app from this repository and follow the steps below. You do **not**
 
 ## What you need
 
-- An Apple Silicon Mac, such as an M1, M2, M3 or later, running macOS 14–27. Gameplay has been tested on one M1 Pro on macOS 26.5.2 and 27.0; another Mac may need troubleshooting. Use the current launcher 0.2.0, which includes the macOS 27 startup fix and fullscreen controls.
+- An Apple Silicon Mac, such as an M1, M2, M3 or later, running macOS 14–27. Gameplay has been tested on one M1 Pro on macOS 26.5.2 and 27.0; another Mac may need troubleshooting. Use the current launcher 0.3.0, which includes the macOS 27 startup fix and fullscreen controls.
 - An internet connection and about 10 GB of free space before setup. This is a practical allowance, not a measured minimum.
 - Your own MapleRoyals account and the official **Windows WZ installer**.
 - [MapleRoyals-Mac.zip](https://github.com/auslach/mapleroyals-mac/raw/refs/heads/main/download/MapleRoyals-Mac.zip), available directly from this repository.
@@ -40,7 +40,7 @@ Double-click **MapleRoyals.app**. If macOS blocks it on first opening, follow [t
 - **Resolution:** choose the screen size and refresh rate, apply them, or restore your normal display.
 - **Settings:** complete setup, install downloaded game updates, view logs, and find game files.
 
-All three groups are visible together. Scroll if your screen is too small to fit the whole launcher. First-time setup is under Settings. Opening the app does not launch anything or apply a resolution. The currently published 0.2.0 launcher uses the earlier layout.
+All three groups are visible together. Scroll if your screen is too small to fit the whole launcher. First-time setup is under Settings. Opening the app does not launch anything or apply a resolution.
 
 If the launcher says Rosetta is needed, click **Enable Rosetta**. Complete Apple's installation prompt yourself, then return to the launcher and click **Check again**. Rosetta lets this Mac run the Intel support software used by the game. If no Rosetta prompt appears, continue.
 
@@ -78,7 +78,7 @@ The launcher does not check the website for versions or download game installers
 
 ## Updating the Mac launcher
 
-If the app stopped showing a game window after a macOS 27 upgrade, get the current ZIP from [the same download link](https://github.com/auslach/mapleroyals-mac/raw/refs/heads/main/download/MapleRoyals-Mac.zip). It contains launcher **0.2.0**, which includes the startup fix and fullscreen controls.
+If the app stopped showing a game window after a macOS 27 upgrade, get the current ZIP from [the same download link](https://github.com/auslach/mapleroyals-mac/raw/refs/heads/main/download/MapleRoyals-Mac.zip). It contains launcher **0.3.0**, which includes the startup fix and fullscreen controls.
 
 1. Close the game normally and quit the old launcher. If you used an old fullscreen helper, restore your display and quit that helper too.
 2. Unpack the new ZIP. Replace the old **MapleRoyals.app** with the new one, wherever you keep it.
@@ -147,8 +147,8 @@ Do not disable system security or override a malware/damaged-app warning. Work o
 | Download link shows 404 / Not Found | Return to the repository README and use its current download link. |
 | Source files but no app | Open **download → MapleRoyals-Mac.zip** in the repository folder and unpack that ZIP. You do not need to run `setup.py`. |
 | Setup stopped partway through | Close the game and installer, quit the launcher, then reopen it and choose the official installer again if asked. Keep the installer until setup finishes. If the problem repeats, use **Show log** and contact the maintainer. |
-| No game window after upgrading to macOS 27 | Follow **Updating an existing installation** above. Use launcher 0.2.0; do not delete or reinstall your game data. |
-| The game fails when selecting a character | A fix for one confirmed cause is included in the upcoming 0.3.0 source, but not the linked 0.2.0 ZIP. You do not need to add DLL files yourself. If it repeats, use Show log and report whether the game closed or returned to login. |
+| No game window after upgrading to macOS 27 | Follow **Updating the Mac launcher** above. Use launcher 0.3.0; do not delete or reinstall your game data. |
+| The game fails when selecting a character | Launcher 0.3.0 includes a fix for one confirmed cause. Gameplay has not been tested again with this release ZIP. You do not need to add DLL files yourself. If it repeats, use Show log and report whether the game closed or returned to login. |
 | 1024×768 feels laggy | Use **800×600**. Fullscreen scaling does not fix this rendering-performance difference. |
 | The game stays small in the top-left corner | Follow the fullscreen steps above. The game's fullscreen toggle alone did not scale correctly on the tested Mac. |
 | The desktop is still scaled after playing | Click **Restore normal display** in the launcher. If you used an older separate helper, restore and quit that helper. |
